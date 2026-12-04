@@ -2,37 +2,131 @@
  * @param {number[][]} grid
  * @return {number}
  */
-var maxAreaOfIsland = function (grid) {
-    let maxArea = 0;
-    const row = grid.length;
-    const col = grid[0].length;
-    const dirs = [
-        [0, 1],
-        [0, -1],
-        [1, 0],
-        [-1, 0]
-    ];
-    for (let m = 0; m < row; m++) {
-        for (let n = 0; n < col; n++) {
-            if (grid[m][n] === 1) {
+var maxAreaOfIsland = function (g) {
+    let m = g.length
+    let n = g[0].length
 
-                maxArea = Math.max(maxArea, dfs(m, n))
+    let tot = m * n
+    let uf = new UF(tot)
+    const key = (i, j) => n * i + j
+
+    let dirs = [
+        [0, -1],
+        [0, 1],
+        [-1, 0],
+        [1, 0],
+    ]
+
+    let isAtleast1Present = false
+
+    function dfs(i, j, pi, pj) {
+        if (i < 0 || i >= m || j < 0 || j >= n) return
+        if (g[i][j] !== 1) return
+
+        isAtleast1Present = true
+
+        g[i][j] = -1
+
+        if (pi !== undefined) {
+            uf.u(key(i, j), key(pi, pj))
+        }
+
+        for (let [di, dj] of dirs) {
+            dfs(i + di, j + dj, i, j)
+        }
+    }
+
+    for (let i = 0; i < m; i++) {
+        for (let j = 0; j < n; j++) {
+            if (g[i][j] === 1) {
+                dfs(i, j, undefined, undefined)
             }
         }
     }
 
-    function dfs(m, n) {
-        //edge
-        if (!(m >= 0 && m < row && n >= 0 && n < col)) return 0
-        if (grid[m][n] === 0) return 0;
+    if (isAtleast1Present === false) return 0
 
-        grid[m][n] = 0;
-        let area = 1;
-        // make neighbour to "0";
-        for (const [dx, dy] of dirs) {
-            area += dfs(m + dx, n + dy);
-        }
-        return area;
+    return uf.maxComponentSize()
+};
+
+class UF {
+    p;
+    s;
+
+    constructor(n) {
+        this.s = new Array(n).fill(1)
+        this.p = new Array(n).fill().map((_, i) => i)
     }
-    return maxArea
+
+    maxComponentSize() {
+        return Math.max(...this.s)
+    }
+
+    f(a) {
+        let { p, s } = this
+
+        if (a === p[a]) return a
+        let r = this.f(p[a])
+        p[a] = r
+        return r
+    }
+
+    u(a, b) {
+        let { p, s } = this
+
+        let ra = this.f(a)
+        let rb = this.f(b)
+
+        if (ra === rb) return false
+
+        if (s[ra] < s[rb]) {
+            [b, a] = [a, b]
+            [rb, ra] = [ra, rb]
+        }
+
+        p[rb] = ra
+        s[ra] += s[rb]
+        s[rb] = 1
+
+        return true
+    }
+}
+
+// maxtrix solution
+var maxAreaOfIsland222222222222 = function (g) {
+    let m = g.length
+    let n = g[0].length
+    let dirs = [
+        [0, -1],
+        [0, 1],
+        [-1, 0],
+        [1, 0],
+    ]
+
+    function dfs(i, j) {
+        if (i < 0 || i >= m || j < 0 || j >= n) return 0
+        if (g[i][j] !== 1) return 0
+
+        let res = 1
+        g[i][j] = -1 // visited
+
+        for (let [di, dj] of dirs) {
+            res += dfs(i + di, j + dj)
+        }
+
+        return res
+    }
+
+    let max = 0
+
+    for (let i = 0; i < m; i++) {
+        for (let j = 0; j < n; j++) {
+            if (g[i][j] === 1) {
+                let a = dfs(i, j)
+                max = Math.max(max, a)
+            }
+        }
+    }
+
+    return max
 };
