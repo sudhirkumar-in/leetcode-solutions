@@ -515,6 +515,7 @@
 | [3875-construct-uniform-parity-array-i](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3895-count-digit-appearances](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/3895-count-digit-appearances) |
 | [3908-valid-digit-number](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/3908-valid-digit-number) |
+| [3945-digit-frequency-score](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/3945-digit-frequency-score) |
 ## Hash Table
 |  |
 | ------- |
@@ -609,6 +610,7 @@
 | [3842-toggle-light-bulbs](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3843-first-element-with-unique-frequency](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/3843-first-element-with-unique-frequency) |
 | [3866-first-unique-even-element](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/3866-first-unique-even-element) |
+| [3945-digit-frequency-score](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/3945-digit-frequency-score) |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Counting
