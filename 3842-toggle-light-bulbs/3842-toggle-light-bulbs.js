@@ -13,7 +13,7 @@ var toggleLightBulbs = function (bulbs) {
             state.set(light, true); // switch on
         }
     }
-    console.log(state)
+    // console.log(state)
     for (const [value, isOn] of state) {
         if (isOn === true) {
             minPriority.enqueue(value);
