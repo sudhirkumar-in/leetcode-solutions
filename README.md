@@ -836,6 +836,7 @@
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0441-arranging-coins](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/0441-arranging-coins) |
@@ -1379,4 +1380,8 @@
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/0202-happy-number) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
