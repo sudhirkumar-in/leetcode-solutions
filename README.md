@@ -244,6 +244,7 @@
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3895-count-digit-appearances](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/3895-count-digit-appearances) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3965-finish-time-of-tasks-i](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/3965-finish-time-of-tasks-i) |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/4065-rearrange-array-by-removing-distinct-values) |
@@ -999,6 +1000,7 @@
 | [2614-prime-in-diagonal](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/2614-prime-in-diagonal) |
 | [3242-design-neighbor-sum-service](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/3242-design-neighbor-sum-service) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Stack
 |  |
 | ------- |
@@ -1177,6 +1179,7 @@
 | [2467-most-profitable-path-in-a-tree](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/2467-most-profitable-path-in-a-tree) |
 | [2477-minimum-fuel-cost-to-report-to-the-capital](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/2477-minimum-fuel-cost-to-report-to-the-capital) |
 | [2685-count-the-number-of-complete-components](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/2685-count-the-number-of-complete-components) |
+| [3898-find-the-degree-of-each-vertex](https://github.com/sudhirkumar-in/leetcode-solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Graph Coloring
 |  |
 | ------- |
